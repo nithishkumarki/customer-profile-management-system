@@ -61,6 +61,7 @@ const MyDropzone = ({ customerId, fetchCustomers }) => {
     )
 }
 
+
 // And now we can use these
 const UpdateCustomerForm = ({fetchCustomers, initialValues, customerId}) => {
     return (
